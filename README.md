@@ -11,8 +11,8 @@ Visit: [pg19-stack.github.io/PGs-Portfolio](https://pg19-stack.github.io/PGs-Por
 ## What's Inside
 
 - **Case Studies** - Five photo cards; each opens the full case study in place
-- **AI Work** - Six projects built with AI, with live links and code, and the workflows behind them
-- **Insights** - Five research work samples (PDF) and how they were made
+- **Work Samples** - Analysis, tools and apps built with AI, plus five research reports (PDF)
+- **AI Practice** - The AI tools I use, how I run them, and my Anthropic certificates
 - **AI Use-Case Prioritizer** - An interactive tool on its own page (`prioritizer.html`)
 - **Capabilities** - Four pillars, how I work, and the toolkit I bring on day one
 - **90-Day Impact Plan** - How I deliver value in the first 90 days
